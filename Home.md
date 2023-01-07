@@ -10,7 +10,7 @@ This plugin works exclusively with the DAX66 6-Source/6-Zone Distributed Audio S
 
 # Installation and Configuration
 ### Obtaining the Plugin
-The latest released version is always available on the Releases tab and is the recommended version to use for your system. Alternatively, you may wish to download the source of this repository which includes all files necessary to install and utilize the plugin.
+The recommended way to download and install the plugin is via the [Indigo Plugin Store](https://www.indigodomo.com/pluginstore/). Alternatively, the latest released version is always available on the Releases tab and is the recommended version to use for your system.
 
 ### Configuring the Plugin
 Upon first installation you will be asked to configure the plugin; please see the instructions on the configuration screen for more information. Most users will be fine with the defaults unless an email is desired when a new version is released.<br />
