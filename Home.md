@@ -14,7 +14,7 @@ The recommended way to download and install the plugin is via the [Indigo Plugin
 
 ### Configuring the Plugin
 Upon first installation you will be asked to configure the plugin; please see the instructions on the configuration screen for more information. Most users will be fine with the defaults unless an email is desired when a new version is released.<br />
-![Plugin Configuration Screen](</docs/images/plugin-configuration-screen.png>)
+![Plugin Configuration Screen](<https://github.com/RogueProeliator/indigo-plugins-dayton-audio/blob/master/docs/images/plugin-configuration-screen.png>)
 
 # Plugin Devices
 ### Master Receiver(s)
