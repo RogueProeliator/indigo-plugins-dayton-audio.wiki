@@ -19,11 +19,11 @@ Upon first installation you will be asked to configure the plugin; please see th
 # Plugin Devices
 ### Master Receiver(s)
 You will need to create a new Dayton Audio Zone Receiver for each master receiver that you have connected to Indigo via serial connection; any slave units connected to the master will automatically be available for control (these show up as additional available zones in Indigo).<br />
-![Receiver Configuration Screen](<docs/images/receiver-device-config-screen.png>)
+![Receiver Configuration Screen](<https://github.com/RogueProeliator/indigo-plugins-dayton-audio/blob/master/docs/images/receiver-device-config-screen.png>)
 
 ### Individual Zones
 After you have created the Indigo devices for your receiver, you will need to create an Indigo device for each zone attached to the receiver that you wish to monitor or control. These zone devices are where you will control the output of the receiver via actions and states.<br />
-![Zone Configuration Screen](<docs/images/zone-device-config-screen.png>)
+![Zone Configuration Screen](<https://github.com/RogueProeliator/indigo-plugins-dayton-audio/blob/master/docs/images/zone-device-config-screen.png>)
 
 # Available Device states
 The plugin tracks several device states where are updated according to the polling frequency of the master receiver. Note that after each action, the appropriate zone is updated immediately. The following zone states are supported:
