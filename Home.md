@@ -1,6 +1,8 @@
 # Introduction
 This Indigo 6.0+ plugin allows Indigo to control the DAX66 6-Source/6-Zone Distributed Audio System from [Dayton Audio](http://www.daytonaudio.com/). Thanks to a robust protocol, this plugin is able to both read and set nearly every aspect of the receiver such as zone power, volume, treble, bass, and more.
 
+_**INDIGO 2022 AND BELOW IMPORTANT NOTE:**_ The latest version that is supported for Indigo versions prior to 2023 is [v1.0.3](https://github.com/RogueProeliator/indigo-plugins-dayton-audio/releases/tag/v1.0.3). This is the last Python 2 release and as such will not receive any additional enhancements. Please consider an upgrade to Indigo 2023+ to support further development of our favorite HA platform!
+
 _**INDIGO 6 IMPORTANT NOTE:**_ The Indigo 6 version of this plugin is end-of-life with respect to new development, however the latest stable version on Indigo 6 is [still available](https://github.com/RogueProeliator/IndigoPlugins-DaytonAudio/releases/tag/v1.0.3) on the releases page and is working as expected at the moment. Please consider an upgrade to Indigo 7 to support further development of our favorite HA platform!
 
 # Hardware Requirements
